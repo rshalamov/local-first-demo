@@ -1,0 +1,552 @@
+{
+  "stats": {
+    "startTime": "2026-12-07T14:55:14.045Z",
+    "duration": 76347.234,
+    "expected": 45,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1540
+        }
+      ]
+    },
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1597
+        }
+      ]
+    },
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1561
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1289
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1638
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1193
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2125
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2272
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2093
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1950
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1990
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1861
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1311
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1297
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1403
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1481
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1581
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1562
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1475
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1518
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1897
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1294
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1153
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1333
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2449
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2498
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 2284
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 734
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 730
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 933
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1271
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1237
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1449
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when План проекта appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1236
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when План проекта appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1120
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when План проекта appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1368
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when Сделать API appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1204
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when Сделать API appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1276
+        }
+      ]
+    },
+    {
+      "title": "14: CRDT comparison reports FAIL when Сделать API appears twice",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1395
+        }
+      ]
+    },
+    {
+      "title": "15: snapshot comparison reports FAIL when both replicas keep A",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1174
+        }
+      ]
+    },
+    {
+      "title": "15: snapshot comparison reports FAIL when both replicas keep A",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1223
+        }
+      ]
+    },
+    {
+      "title": "15: snapshot comparison reports FAIL when both replicas keep A",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1552
+        }
+      ]
+    },
+    {
+      "title": "16: offline scenario reports FAIL when an IndexedDB write aborts after disconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1376
+        }
+      ]
+    },
+    {
+      "title": "16: offline scenario reports FAIL when an IndexedDB write aborts after disconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1244
+        }
+      ]
+    },
+    {
+      "title": "16: offline scenario reports FAIL when an IndexedDB write aborts after disconnect",
+      "status": "expected",
+      "repeatEachIndex": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "duration": 1994
+        }
+      ]
+    }
+  ]
+}

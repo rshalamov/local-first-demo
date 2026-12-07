@@ -1,0 +1,13 @@
+Absolute local paths redacted. Test outcomes, counts and timings are unchanged.
+
+
+> local-first-lab@1.0.0 experiment
+> node dist-server/scripts/experiment.js
+
+{
+  "experiment": "common seed + parallel insert + delivery + replay x10",
+  "converged": true,
+  "duplicateDeliveryChangedText": false,
+  "crdtResult": "Написать тесты\nСделать API\nПлан проекта\n",
+  "overwriteResult": "Написать тесты\nПлан проекта\n"
+}

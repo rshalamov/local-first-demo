@@ -1,0 +1,30 @@
+Absolute local paths redacted. Test outcomes, counts and timings are unchanged.
+
+
+> local-first-lab@1.0.0 test:e2e
+> playwright test
+
+[WebServer] (node:17200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 15 tests using 1 worker
+
+(node:18048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e\lab.spec.ts:40:1 › 01: genuine CRDT comparison preserves both concurrent inserts and common seed (1.6s)
+  ok  2 tests\e2e\lab.spec.ts:50:1 › 02: server-arrival whole-document replacement loses A after B arrives (1.2s)
+  ok  3 tests\e2e\lab.spec.ts:60:1 › 03: offline replicas cannot synchronize through shared storage or BroadcastChannel (2.4s)
+  ok  4 tests\e2e\lab.spec.ts:72:1 › 04–06: actual listener outage, offline editing, IndexedDB restore and reconnect (2.0s)
+  ok  5 tests\e2e\lab.spec.ts:103:1 › 07: same wire update delivered three times to each replica is idempotent (1.4s)
+  ok  6 tests\e2e\lab.spec.ts:121:1 › 08: editable text supports replacements, deletion, Unicode and live exchange (1.7s)
+  ok  7 tests\e2e\lab.spec.ts:137:1 › 09: reset clears local mode databases and isolates server history (1.6s)
+  ok  8 tests\e2e\lab.spec.ts:152:1 › 10: service worker reloads cached shell while all browser networking is unavailable (1.2s)
+  ok  9 tests\e2e\lab.spec.ts:167:1 › 11: reconnect retries automatically after live listener restoration (2.5s)
+  ok 10 tests\e2e\lab.spec.ts:179:1 › 12: small-screen layout has no horizontal overflow (805ms)
+  ok 11 tests\e2e\lab.spec.ts:185:1 › 13: storage failure is visible while memory editing and WebSocket exchange remain usable (1.3s)
+  ok 12 tests\e2e\lab.spec.ts:202:3 › 14: CRDT comparison reports FAIL when План проекта appears twice (1.2s)
+  ok 13 tests\e2e\lab.spec.ts:202:3 › 14: CRDT comparison reports FAIL when Сделать API appears twice (1.3s)
+  ok 14 tests\e2e\lab.spec.ts:226:1 › 15: snapshot comparison reports FAIL when both replicas keep A (1.3s)
+  ok 15 tests\e2e\lab.spec.ts:243:1 › 16: offline scenario reports FAIL when an IndexedDB write aborts after disconnect (1.4s)
+
+  15 passed (25.9s)

@@ -1,0 +1,380 @@
+{
+  "platform": "win32",
+  "architecture": "x64",
+  "node": "v24.22.3",
+  "browser": "Chromium",
+  "browserExecutable": "chrome.exe",
+  "stats": {
+    "startTime": "2026-12-07T14:11:11.478Z",
+    "duration": 59776.19,
+    "expected": 33,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1661
+        }
+      ]
+    },
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1656
+        }
+      ]
+    },
+    {
+      "title": "01: genuine CRDT comparison preserves both concurrent inserts and common seed",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1502
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1295
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1168
+        }
+      ]
+    },
+    {
+      "title": "02: server-arrival whole-document replacement loses A after B arrives",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1307
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2125
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2117
+        }
+      ]
+    },
+    {
+      "title": "03: offline replicas cannot synchronize through shared storage or BroadcastChannel",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2100
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2043
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1868
+        }
+      ]
+    },
+    {
+      "title": "04–06: actual listener outage, offline editing, IndexedDB restore and reconnect",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2117
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1282
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1381
+        }
+      ]
+    },
+    {
+      "title": "07: same wire update delivered three times to each replica is idempotent",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1525
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1577
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1708
+        }
+      ]
+    },
+    {
+      "title": "08: editable text supports replacements, deletion, Unicode and live exchange",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1712
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1739
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1589
+        }
+      ]
+    },
+    {
+      "title": "09: reset clears local mode databases and isolates server history",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1810
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1275
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1394
+        }
+      ]
+    },
+    {
+      "title": "10: service worker reloads cached shell while all browser networking is unavailable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1376
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2143
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2600
+        }
+      ]
+    },
+    {
+      "title": "11: reconnect retries automatically after live listener restoration",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 2667
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 789
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 846
+        }
+      ]
+    },
+    {
+      "title": "12: small-screen layout has no horizontal overflow",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 889
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1322
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1305
+        }
+      ]
+    },
+    {
+      "title": "13: storage failure is visible while memory editing and WebSocket exchange remain usable",
+      "status": "expected",
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1517
+        }
+      ]
+    }
+  ]
+}

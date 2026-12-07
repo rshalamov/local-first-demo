@@ -1,0 +1,17 @@
+Absolute local paths redacted. Test outcomes, counts and timings are unchanged.
+
+LocalFirst Lab: http://127.0.0.1:4173 · WebSocket :1234
+PASS: Node process exited, ports 4173 and 1234 refused TCP, cached shell reloaded and IndexedDB restored and accepted edits.
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 45 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  8.17 kB │ gzip:  2.88 kB
+dist/assets/index-DKOpVKcA.css  10.64 kB │ gzip:  3.22 kB
+dist/assets/index-B6L74hnA.js   95.03 kB │ gzip: 29.73 kB
+
+✓ built in 228ms
+Service Worker: 6 local files, cache 37e53d10151c4d65
+LocalFirst Lab: http://127.0.0.1:4173 · WebSocket :1234
+PASS: rebuilt shell activated a new cache, removed the old cache, and served the new slide and restored document after Node exited again.

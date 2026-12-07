@@ -1,0 +1,7 @@
+{
+  "experiment": "common seed + parallel insert + delivery + replay x10",
+  "converged": true,
+  "duplicateDeliveryChangedText": false,
+  "crdtResult": "Сделать API\nНаписать тесты\nПлан проекта\n",
+  "overwriteResult": "Написать тесты\nПлан проекта\n"
+}

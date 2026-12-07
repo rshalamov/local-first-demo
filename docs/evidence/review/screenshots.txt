@@ -1,0 +1,7 @@
+Absolute local paths redacted. Test outcomes, counts and timings are unchanged.
+
+
+> local-first-lab@1.0.0 screenshots
+> node scripts/capture.mjs
+
+Captured 7 screenshots of the running production build; no mockups.

@@ -1,0 +1,42 @@
+Absolute local paths redacted. Test outcomes, counts and timings are unchanged.
+
+
+> local-first-lab@1.0.0 check
+> npm run lint && npm run typecheck && npm test && npm run build
+
+
+> local-first-lab@1.0.0 lint
+> eslint .
+
+
+> local-first-lab@1.0.0 typecheck
+> tsc --noEmit && tsc -p tsconfig.server.json --noEmit
+
+
+> local-first-lab@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  1 passed (1)
+      Tests  23 passed (23)
+   Start at  17:12:23
+   Duration  678ms (import 57%, transform 28%, tests 11%, worker 4%)
+
+
+> local-first-lab@1.0.0 build
+> tsc -p tsconfig.server.json && vite build && node scripts/build-sw.mjs
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 45 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  8.17 kB │ gzip:  2.88 kB
+dist/assets/index-DKOpVKcA.css  10.64 kB │ gzip:  3.22 kB
+dist/assets/index-DCDtTzf0.js   93.81 kB │ gzip: 29.35 kB
+
+✓ built in 240ms
+Service Worker: 6 local files, cache 1d4ff05adcb61ec0

@@ -1,0 +1,36 @@
+{
+  "name": "local-first-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A reproducible local-first/CRDT teaching laboratory",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24.0.0 <25 || >=26.0.0" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc -p tsconfig.server.json && vite build && node scripts/build-sw.mjs",
+    "start": "node dist-server/server/main.js",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:e2e:repeat": "playwright test --repeat-each=3",
+    "browsers": "playwright install chromium",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "licenses": "node scripts/licenses.mjs",
+    "experiment": "node dist-server/scripts/experiment.js",
+    "screenshots": "node scripts/capture.mjs"
+  },
+  "dependencies": { "ws": "8.23.1", "yjs": "13.6.33" },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.10.1",
+    "@types/ws": "8.18.2",
+    "eslint": "10.16.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}
