@@ -1,12 +1,12 @@
-# Actual verification results
+# Verification results
 
-Final review checks ran on **7 December 2026**, Europe/Moscow, against implementation commit `8870bca38f47337b31ec0ecae72f83ca003c82d5` on base `5e667e0bec669bfb8be02e1ed5dcbf6cd2f51a27`. The [final transcripts](evidence/review/) include [structured browser results](evidence/review/e2e-summary.json). The original verification remains in [the parent evidence directory](evidence/).
+Local verification ran on **7 December 2026** against implementation commit `8870bca38f47337b31ec0ecae72f83ca003c82d5`. The [test transcripts](evidence/review/) include [structured browser results](evidence/review/e2e-summary.json). The original verification remains in [the parent evidence directory](evidence/).
 
 ## Environment
 
 Windows x64; Node **24.22.3** (bundled runtime invoked explicitly), npm **11.6.2**; Playwright **1.65.2**, Chromium **159.0.8154.6** (Playwright build 1255). Dependency/browser download required internet. Runtime demonstration assets are local. Browser tests use production builds and one worker to avoid competing server-control experiments.
 
-The final checks explicitly invoked Node 24.22.3 because this machine also has Node 25 and the Microsoft HPC command named `node.exe`.
+Use Node.js 24; on Windows, check that `node --version` resolves to Node.js rather than an unrelated executable.
 
 ## Executed commands
 
@@ -15,13 +15,13 @@ The final checks explicitly invoked Node 24.22.3 because this machine also has N
 | `npm run check` | PASS. Lint, strict typecheck, **23/23 unit tests** and production build including the generated Service Worker |
 | `npm run test:e2e:repeat` | **45/45 browser executions PASS** across 15 tests × 3, with zero skipped, unexpected or flaky results and no retries |
 | `npm run experiment` | PASS; real Yjs convergence, original line and both inserts once, duplicate application ×10 unchanged, baseline loses A |
-| `npm run screenshots` | PASS. Seven captures regenerated from the final production build, including the corrected slide 9 |
+| `npm run screenshots` | PASS. Seven captures from the v1.0.0 production build |
 | Fresh local clone | `npm ci --offline --no-audit` installed 139 packages from cached registry tarballs, without inherited dependencies or build output. `npm run check` and **15/15 E2E tests** passed. The clone's tracked files stayed clean |
 | Full Node.js shutdown | PASS. After test process exit, both ports refused TCP. Chromium reloaded the cached shell, restored a saved document and committed another local edit |
 | Service Worker update | PASS. A second build activated a new cache, removed the old one and served the new slide title after Node.js exited again. The local edit survived |
 | Secret-pattern scan and `git diff --check` | PASS for the packaged source tree. The pattern scan covers common token formats and private-key headers |
 
-The final build emitted 95.03 kB JS and 10.64 kB CSS before gzip. The earlier license review covers 165 lockfile entries, 131 installed license texts and 10 additional notices. Dependencies and the lockfile are unchanged by this revision.
+The final build emitted 95.03 kB JS and 10.64 kB CSS before gzip. The dependency license inventory covers 165 lockfile entries, 131 installed license texts and 10 additional notices. Dependencies and the lockfile are unchanged by this revision.
 
 ## Experimental outcomes
 
@@ -54,17 +54,17 @@ The separate Chromium check used the clean clone and a fresh browser context wit
 ## Evidence files
 
 - `evidence/review/`: final check, experiment, repeated E2E, clean clone, screenshot and Service Worker transcripts. `e2e-summary.json` records browser statuses, repeat indices, attempts and durations.
-- `evidence/`: original verification reports from the base revision, retained separately from the review run.
-- `screenshots/01-laboratory.png` through `07-talk.png`: actual UI captures; no simulated product screenshots.
+- `evidence/`: original verification reports from the base revision, retained separately from the final local test run.
+- `screenshots/01-laboratory.png` through `07-talk.png`: historical UI captures from v1.0.0; UI labels may differ on main.
 
-Published copies of the logs replace absolute local paths with placeholders such as `<repository>` and `<clean-clone>`. Edited transcripts carry a redaction notice. Test results, counts and timings are preserved. The public history excludes the earlier local commits containing the original paths.
+Published copies of the logs replace absolute local paths with placeholders such as `<repository>` and `<clean-clone>`. Edited transcripts carry a redaction notice. Test results, counts and timings are preserved.
 
-## Local repository and release artifacts
+## Release verification
 
-These local checks apply to the independently accepted snapshot `3c13076f4d3c2732f0b4851c784de635a419a5c0`. The public import preserves the tested application and updates publication documentation. CI runs for the public SHA are listed in [GitHub Actions](https://github.com/rshalamov/local-first-demo/actions/workflows/ci.yml). Source downloads are available from [GitHub Releases](https://github.com/rshalamov/local-first-demo/releases).
+The public [v1.0.0 release](https://github.com/rshalamov/local-first-demo/releases/tag/v1.0.0) points to commit `99eb2e015c8b88ed3ed8074a985b4ee83b529746`. Both Windows and Ubuntu jobs in [GitHub Actions run 47851662443](https://github.com/rshalamov/local-first-demo/actions/runs/47851662443) completed successfully: lint, typecheck, build, 23 unit tests, 15 Chromium tests and the terminal experiment per platform. Subsequent commits have their own workflow runs.
 
-## Not executed / known limits
+## Known limits
 
-The local review did not execute Ubuntu or macOS. Remote Windows and Ubuntu CI results are tracked separately in GitHub Actions. Firefox, WebKit, real mobile devices, assistive-technology audits, crash/power-loss durability, browser eviction, adversarial protocol inputs, large-document scaling and multi-device UX were outside the review scope.
+Local verification used Windows; Windows and Ubuntu are covered by the release CI run above. macOS was not tested. Firefox, WebKit, real mobile devices, assistive-technology audits, crash/power-loss durability, browser eviction, adversarial protocol inputs, large-document scaling and multi-device UX were outside the verification scope.
 
-Independent review accepted the fixes and the owner approved publication. The server remains a local teaching service with in-memory state.
+The server is intended for local use and holds state in memory.

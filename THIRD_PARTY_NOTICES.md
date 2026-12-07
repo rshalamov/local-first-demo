@@ -1,6 +1,6 @@
 # Third-party code and license inventory
 
-Original lab implementation: MIT, see [LICENSE](LICENSE). Owner-supplied prototype provenance and attribution review are documented in [docs/AUDIT.md](docs/AUDIT.md). No third-party application/template repository or scientific PDF was copied into the project.
+Original lab implementation: MIT, see [LICENSE](LICENSE). The implementation was developed from an earlier owner-supplied prototype; the original prototype archive was not distributed and did not include a separate license. The final implementation retains its architectural concepts and experiment sequence. No unrelated third-party application/template repository or scientific PDF was copied into the project.
 
 ## Runtime dependencies
 
@@ -13,7 +13,7 @@ Original lab implementation: MIT, see [LICENSE](LICENSE). Owner-supplied prototy
 
 Yjs implements the CRDT algorithm. The project does not present that algorithm as original work. `ws` provides the Node server; the browser uses its built-in WebSocket. The prototype's y-websocket/y-indexeddb packages are not final dependencies.
 
-## Development dependency review
+## Development dependencies
 
 Generated [docs/DEPENDENCIES.json](docs/DEPENDENCIES.json) lists **165 lockfile entries**, including optional platform packages; every entry declares a license. **131 installed package license files and 10 additional notice files** were copied verbatim into `docs/licenses/` on the tested Windows x64 installation, including Playwright's NOTICE and ThirdPartyNotices files. Optional packages for other operating systems are represented by lockfile metadata, not falsely reported as installed/read. Regenerate on another platform with `npm run licenses` to capture its installed notices.
 
@@ -23,6 +23,6 @@ The MPL-2.0 entries are unmodified `lightningcss` development tooling and its pl
 
 Playwright/Chromium downloads are testing tools stored outside the repository. Browser binaries, node_modules and build outputs are not included in the source archive. The project itself does not distribute those browser binaries. No fonts, remote images, stock assets or third-party icons are included; the icon and visual design are original HTML/CSS/SVG.
 
-## Review procedure
+## Inventory procedure
 
-`scripts/licenses.mjs` reads the lockfile's license fields and copies the primary LICENSE/LICENCE text plus other top-level files named with license/notice/copyright in each installed package. It does not claim a complete automated scan of embedded source headers. The independent release reviewer should confirm the intended source-only distribution and project attribution. Scientific works are cited in [SOURCES.md](docs/SOURCES.md), not relicensed under this project's MIT license.
+`scripts/licenses.mjs` reads the lockfile's license fields and copies the primary LICENSE/LICENCE text plus other top-level files named with license/notice/copyright in each installed package. It does not claim a complete automated scan of embedded source headers. Scientific works are cited in [SOURCES.md](docs/SOURCES.md), not relicensed under this project's MIT license.

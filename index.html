@@ -10,7 +10,7 @@
 </head>
 <body>
 <div class="app-shell">
-  <header class="topbar"><a class="brand" href="/" aria-label="LocalFirst Lab"><span class="brand-mark">L<span>F</span></span> LocalFirst <b>Lab</b></a><span class="top-note">ИНТЕРАКТИВНАЯ ЛАБОРАТОРИЯ <i> / </i> 2026</span><a class="text-link" href="/talk.html" target="_blank" rel="noopener">Материалы доклада ↗</a></header>
+  <header class="topbar"><a class="brand" href="/" aria-label="LocalFirst Lab"><span class="brand-mark">L<span>F</span></span> LocalFirst <b>Lab</b></a><span class="top-note">ИНТЕРАКТИВНАЯ ЛАБОРАТОРИЯ</span><a class="text-link" href="/talk.html" target="_blank" rel="noopener">Как это работает ↗</a></header>
   <main>
     <div class="hero"><div><div class="eyebrow"><span class="dot"></span> LOCAL-FIRST АРХИТЕКТУРА</div><h1>Сначала локально.<br><em>Вместе — при подключении.</em></h1><p>Две независимые копии. Один документ. Отключите сеть,<br class="desktop-break"> измените обе версии и посмотрите, что сохранится.</p></div><div class="hero-art" aria-hidden="true"><div class="art-node">A<small>LOCAL</small></div><div class="art-path">······<span>⇄</span>······</div><div class="art-node second">B<small>LOCAL</small></div><span class="art-label">разные истории → общее состояние</span></div></div>
     <section class="experiment-bar" aria-label="Управление экспериментом"><div><span class="small-label">МЕТОД СИНХРОНИЗАЦИИ</span><div class="segmented"><button id="mode-crdt" aria-pressed="true">Yjs CRDT <span>слияние</span></button><button id="mode-overwrite" aria-pressed="false">Перезапись <span>снимок целиком</span></button></div></div><div class="server-control"><span class="small-label">СЕРВЕР СИНХРОНИЗАЦИИ · :1234</span><button id="server-toggle" class="server-button"><span class="dot"></span><span id="server-status">Проверка…</span></button></div><button id="reset" class="quiet-button">↻ Сбросить эксперимент</button></section>
@@ -22,7 +22,7 @@
     </section>
     <div class="convergence-bar"><span id="convergence">● Копии совпадают</span><span id="room-label"></span><span id="shell-status">Оболочка: проверка кэша…</span></div>
     <section class="observability"><div class="journal"><div class="section-caption"><h2>Журнал событий <span class="live-label">LIVE</span></h2><button id="clear-log" class="text-button">Очистить</button></div><div class="log-header"><span>ВРЕМЯ</span><span>УЗЕЛ</span><span>СОБЫТИЕ</span></div><ol id="event-log" aria-label="Журнал событий"></ol></div><aside class="explanation"><span class="small-label">ЧТО ПРОИСХОДИТ</span><h2 id="explanation-title">Слияние операций</h2><p id="explanation-text">Yjs сохраняет операции с идентификаторами. Когда все обновления доставлены, реплики сходятся к одному состоянию.</p><div class="flow"><span>Правка</span><i>→</i><span>Y.Doc</span><i>→</i><span>IndexedDB</span></div><p class="footnote">Сохранение на устройстве и обмен по сети — независимые процессы. Совпадение текста не доказывает доставку всех обновлений.</p></aside></section>
-    <footer><span><b>LocalFirst Lab</b> · учебный стенд</span><span>Yjs CRDT · IndexedDB · WebSocket <i> / </i> без внешних сервисов</span></footer>
+    <footer><span><b>LocalFirst Lab</b> · CRDT playground</span><span>Yjs CRDT · IndexedDB · WebSocket <i> / </i> без внешних сервисов</span></footer>
   </main>
 </div>
 <script type="module" src="/src/main.ts"></script>

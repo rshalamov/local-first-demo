@@ -19,7 +19,7 @@ The lab demonstrates specific finite executions. Passing tests do not constitute
 | C13 | Free text replacement, deletion and emoji work for tested edits and persist across reload | S5 for UTF-16 API positions | Unit edit cases; E2E 08, including empty document reload |
 | C14 | Reset isolates stale server history and removes both current-room mode databases | Own code invariant | E2E 09 checks different room, old databases absent, initial text after connecting |
 | C15 | Storage failure is visible and memory/network editing still works | Failure-handling contract | E2E 13 denies `IndexedDB.open` and verifies live A→B exchange. E2E 16 aborts A's transaction while B saves successfully and verifies that A remains editable |
-| C16 | Build/start/test from a clean local clone is reproducible in the recorded Windows environment | Own release criterion | Clean-clone evidence in RESULTS.md; remote clone remains unavailable until publication |
+| C16 | Build/start/test from a clean local clone is reproducible in the recorded Windows environment | Own release criterion | Clean-clone evidence and release CI in RESULTS.md |
 | C17 | Each successful write replaces the stored value with the current encoded Y.Doc state. The UI event journal is separate and bounded | Persistence scope | `Y.encodeStateAsUpdate`, `LocalStore.save` and UI journal limit in `src/main.ts` |
 | C18 | Chromium can reload the cached shell following full Node process exit and serve the next build after a requested worker update | S8 for lifecycle semantics | Separate check recorded in [RESULTS.md](RESULTS.md) and its [transcript](evidence/review/sw.txt). Both TCP ports refused connections during the offline reloads |
 
